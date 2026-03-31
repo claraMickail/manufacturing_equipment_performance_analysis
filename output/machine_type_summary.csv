@@ -1,0 +1,4 @@
+Type,total_units,failures,avg_tool_wear,avg_rot_speed,avg_torque,failure_rate_percent
+H,1003,21,107.42,1538.15,39.84,2.09
+L,6000,235,108.38,1539.47,40.0,3.92
+M,2997,83,107.27,1537.6,40.02,2.77
